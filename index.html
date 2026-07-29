@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="bgMusic" loop>
+    <source src="assets/music.mp3" type="audio/mpeg">
+</audio>
+
+<div class="cursor"></div>
+
+<!-- 1. Landing -->
+<section id="landing" class="scene active">
+    <div class="content">
+        <h3>02 AUG 2026</h3>
+        <h1>Not everyone deserves<br>trying</h1>
+        <h2>You do.</h2>
+        <p class="prompt">Press ENTER</p>
+    </div>
+</section>
+
+<!-- 2. Hero -->
+<section id="hero" class="scene">
+    <img src="assets/profile.jpg" alt="profile">
+    <h1 id="typing"></h1>
+</section>
+
+<!-- 3. Story -->
+<section id="story" class="scene">
+    <div class="story-text">
+        <p class="line">Brothers not by blood.</p>
+        <p class="line">by loyalty.</p>
+        <p class="line">bitches come.</p>
+        <p class="line">bitches go.</p>
+        <p class="line final">brothers remain.</p>
+    </div>
+</section>
+
+<!-- 4. Timeline -->
+<section id="timeline" class="scene">
+    <div class="memory active">
+        <h1>2024</h1>
+        <img src="assets/memory1.jpg" alt="">
+        <p>most handsome boy I know</p>
+    </div>
+    <div class="memory">
+        <h1>2025</h1>
+        <img src="assets/memory2.jpg" alt="">
+        <p>looks like a gangsta</p>
+    </div>
+    <div class="memory">
+        <h1>2024</h1>
+        <img src="assets/memory3.jpg" alt="">
+        <p>We kept moving.</p>
+    </div>
+    <button id="nextMemory">NEXT →</button>
+</section>
+
+<!-- 5. Final Scene -->
+<section id="final-scene" class="scene">
+
+    <div id="loadingBox">
+        <p id="scan1">SYSTEM:// Memory Scan Completed</p>
+        <p id="scan2">1 Special Memory Found</p>
+        <p id="scan3">Decrypting...</p>
+        <div class="progress">
+            <div class="progress-bar"></div>
+        </div>
+    </div>
+
+    <div id="birthdayMessage">
+        <h1>Happy Birthday,</h1>
+        <h2>Brother.</h2>
+
+        <p>People change.<br>Years pass.<br>Memories fade.</p>
+
+        <p>But...<br><br>Some people remain family without sharing blood.</p>
+
+        <p>Thank you...<br>For every laugh.<br>Every memory.<br>Every moment.</p>
+
+        <p>I'm proud<br>to call you<br>my brother.</p>
+
+        <p>I hope<br>every dream<br>you chase<br>becomes real.</p>
+
+        <h3>Stay Rare.<br>Stay Different.<br>Stay You.</h3>
+
+        <div class="end">
+            <h1>🖤 Happy Birthday 🖤</h1>
+            <p>See You At The Top.</p>
+            <span>Created by<br>Mmd Hosein</span>
+        </div>
+    </div>
+
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
